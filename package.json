@@ -34,7 +34,7 @@
   ],
   "dependencies": {
     "find-babel-config": "^1.1.0",
-    "glob": "^7.1.2",
+    "glob": "^15.0.8",
     "pkg-up": "^2.0.0",
     "reselect": "^3.0.1",
     "resolve": "^1.4.0"
@@ -56,7 +56,7 @@
     "jest": "^23.6.0",
     "lint-staged": "^7.0.0",
     "prettier-eslint-cli": "^4.7.1",
-    "standard-version": "^4.2.0"
+    "standard-version": "^9.5.0"
   },
   "scripts": {
     "lint": "eslint src test",
